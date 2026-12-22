@@ -6,6 +6,7 @@ updates:
       - "/"
       - "/bugdna-core"
       - "/bugdna-cli"
+      - "/bugdna-maven-plugin"
       - "/bugdna-spring-boot-starter"
     schedule:
       interval: "weekly"
