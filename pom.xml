@@ -65,6 +65,8 @@
         <log4j2.version>2.25.5</log4j2.version>
         <netty.version>4.2.17.Final</netty.version>
         <tomcat.version>11.0.29</tomcat.version>
+        <opentelemetry.version>1.67.0</opentelemetry.version>
+        <guava.version>33.7.2-jre</guava.version>
         <sonar.organization>arnabnandy7</sonar.organization>
         <sonar.projectKey>arnabnandy7_bugdna</sonar.projectKey>
         <sonar.coverage.jacoco.xmlReportPaths>
@@ -98,6 +100,18 @@
                 <version>${netty.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
+            </dependency>
+            <dependency>
+                <groupId>io.opentelemetry</groupId>
+                <artifactId>opentelemetry-bom</artifactId>
+                <version>${opentelemetry.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+            <dependency>
+                <groupId>com.google.guava</groupId>
+                <artifactId>guava</artifactId>
+                <version>${guava.version}</version>
             </dependency>
             <dependency>
                 <groupId>org.apache.tomcat.embed</groupId>
